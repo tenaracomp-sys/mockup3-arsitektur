@@ -1,0 +1,126 @@
+MOCK 3 — Website Sekolah Arsitektur UII, versi isi lengkap (paket developer)
+================================================================================
+Varian desain MOCK 2, diisi dari Lampiran B "Narasi Web Reputasi dan Area Riset
+Sekolah Arsitektur UII" (November 2026). Satu berkas HTML mandiri, 15 halaman,
+tanpa server, tanpa internet.
+
+ISI
+  MOCK_3.html          hasil build, 939590 byte, 15 halaman, tanpa dependensi luar
+  build_mock2.py       sumber: seluruh HTML, CSS, JS, teks halaman
+  pages_mock3.py       blok halaman baru, disalin dari Lampiran B apa adanya
+  dosen.json           37 profil dosen hasil ekstraksi Bab 5, dipakai saat build
+  llms.txt             peta isi untuk sistem AI (Bab 6.2 dokumen)
+  uii_img/             aset gambar: foto JARS, logo UII, logo akreditasi
+  BACA_DULU.txt        berkas ini
+
+KEBUTUHAN DAN CARA BUILD
+  Python 3.9+ saja. Tidak perlu Node, tidak perlu paket tambahan.
+      python build_mock2.py
+  Keluaran MOCK_3.html dan llms.txt di folder skrip. Skrip memakai folder
+  tempatnya berada, jadi bisa dijalankan di mana saja.
+
+CEK HASIL BUILD
+  MD5 acuan MOCK_3.html = a3803d3ff5a58d456fd6c84943dede4a
+  Windows certutil -hashfile MOCK_3.html MD5 | macOS md5 | Linux md5sum
+
+PETA DOKUMEN KE HALAMAN
+  Lampiran B 2.1 sampai 2.3  ->  halaman akreditasi (tabel per program) dan fakta
+  Lampiran B 3.2             ->  tabel pemetaan tujuh pusat riset ke lima area, di halaman riset
+  Lampiran B 3.4             ->  susunan halaman, lihat daftar di bawah
+  Lampiran B 4.1             ->  halaman tentang
+  Lampiran B 4.2             ->  halaman akreditasi
+  Lampiran B 4.3             ->  halaman riset, dua flagship dan irisan prioritas
+  Lampiran B 4.4             ->  halaman riset, lima area dengan kolom seragam
+  Lampiran B 4.5             ->  templat kolom profil dosen
+  Lampiran B 4.6             ->  halaman fakta dan angka
+  Lampiran B 4.7             ->  halaman FAQ, sepuluh pertanyaan
+  Lampiran B 5.1 sampai 5.5  ->  halaman dosen, 37 profil terkelompok per area
+  Lampiran B 6.1             ->  JSON-LD CollegeOrUniversity dan FAQPage di kepala HTML
+  Lampiran B 6.2             ->  llms.txt
+  Lampiran B 3.1, AoC        ->  halaman commons, menggantikan Design Consultation
+
+DAFTAR HALAMAN (15)
+  beranda, program, sarjana, iup, ppar, magister, riset, dosen, akreditasi,
+  fakta, faq, commons, akademik, penerimaan, tentang
+  Nav utama: Penerimaan, Program Studi, Riset, Dosen, Fakta, Tentang.
+  Akreditasi dicapai dari beranda, fakta, tentang, dan satu kartu di riset.
+
+SKEMA WARNA
+  Kembali ke skema MOCK 2 seperti diminta: biru + kuning. Tidak ada ungu.
+    --navy        #14509E  pita atas, tombol utama, kata aksen di judul, massa 3D
+    --navy-deep   #0E3A78  garis struktural, tepi
+    --gold        #FFC400  garis eyebrow, titik, garis bawah menu, massa laboratorium
+    --gold-bright #FFD000  hanya teks kecil di atas biru (pita atas)
+    --paper #F7F7F3 latar | --ink #0B0E13 teks | --mut #565B64 teks sekunder | --line #DEDCD2
+
+  Larangan: kuning tidak untuk teks di atas latar terang (kontras gagal);
+  kuning hanya untuk garis, titik, dan bidang di atas biru tua.
+  Biru dipilih pada hue <= 215 derajat supaya tidak terbaca ungu. Nilai lama
+  #281068 (indigo lambang) dan #4A3F6B (gradien judul) sudah dihapus karena
+  itulah yang membuat halaman terasa ungu.
+  Modul 3D dianulir. Beranda memakai foto studio maket Gedung JARS sebagai
+  gambar utama, dengan caption di dalam gradasi gelap di tepi bawah.
+  Foto galeri juga memakai gradasi gelap di bawah supaya caption putih terbaca.
+
+
+TANDA CEK
+  Teks dokumen yang masih bertanda [verifikasi], [isi], atau [tayang setelah ...]
+  ditayangkan sebagai chip kecil "cek" berlatar krem-emas. Aturannya, chip itu
+  belum boleh dikutip sebagai fakta dan harus hilang sebelum situs resmi tayang.
+  Daftar yang masih bertanda cek ada di halaman akreditasi (nomor SK profesi,
+  sertifikat KAAB, masa berlaku magister, izin doktor), fakta (gelar M.Ars.,
+  durasi profesi, keketatan, biaya magister), dan commons (daftar proyek).
+
+AGAR MUDAH DITEMUKAN MESIN PENCARI DAN AI
+  1. JAWABAN SINGKAT. Tiap halaman dibuka satu paragraf tiga baris yang menyebut
+     nama unit lengkap, angka, dan kesimpulan. Paragraf ini ditulis supaya tetap
+     benar bila dikutip sendiri, tanpa kalimat "seperti dijelaskan di atas".
+  2. llms.txt. Berkas kecil di akar situs berisi ringkasan: empat jenjang, dua
+     flagship, lima area riset, 37 dosen, akreditasi per program dengan nomor SK,
+     daftar halaman inti, dan catatan tanggal pembaruan. Dibuat ulang dari skrip,
+     jadi tidak bisa ketinggalan zaman sendiri.
+  3. JSON-LD di kepala HTML. CollegeOrUniversity dengan alamat dan induk organisasi,
+     tiga EducationalOccupationalProgram, FAQPage dari sepuluh pertanyaan, daftar
+     Person dosen, dan daftar area riset. Ini yang dibaca Google dan asisten AI.
+  4. Satu topik satu halaman. Judul memakai kata yang dicari orang, misalnya
+     "Biaya kuliah Arsitektur UII", bukan "Investasi Masa Depan".
+  5. Angka selalu bertanggal. Sumber dan tanggal disebut di badan teks, bukan hanya
+     di catatan kaki, karena kutipan AI sering mengambil satu paragraf saja.
+  6. Kalau menambah halaman baru: tambahkan ke NAV atau tautan isi, tulis blok
+     JAWABAN SINGKAT, lalu daftarkan di llms.txt dan JSON-LD. Tanpa tiga langkah
+     itu halaman baru hampir tidak terbaca mesin.
+
+ATURAN KONTEN
+  1. Satu halaman satu topik, paragraf berdiri sendiri dan menyebut nama unit lengkap.
+  2. Fakta bertanggal, dengan nomor SK bila ada.
+  3. Sel kosong ditulis terbuka, tidak dikarang.
+  4. Nama unit seragam, Sekolah Arsitektur UII, fakultas FTDI.
+  5. Nada positif, membesarkan mahasiswa, tanpa melebih-lebihkan. Tulis apa yang
+     didapat mahasiswa, bukan apa yang tidak didapat di kampus lain. Kalimat
+     pembanding negatif ("bukan sekadar", "bukan studi kasus fiktif") dilarang.
+  6. Proses internal tidak pernah masuk halaman publik: kata menunggu konfirmasi,
+     sengaja dibiarkan, pekerjaan rumah, menyusul, dan catatan menggantikan
+     halaman lama hanya boleh ada di berkas kerja, bukan di HTML. Bila data belum
+     ada, cukup tandai chip cek, tanpa menjelaskan dapur sendiri.
+  7. Kalimat boleh dikutip sendiri tanpa jatuh maknanya, dan tanpa mengklaim
+     peringkat, jumlah lulusan, atau keunggulan yang belum berangka.
+
+TATA LETAK
+  Lebar > 960 px: menu satu baris di kanan wordmark.
+  Lebar <= 960 px: menu turun jadi baris kedua, kisi 3 kolom x 2 baris,
+  semua enam item tetap terlihat tanpa tombol lipat. Item aktif bergaris
+  bawah kuning. Diuji tanpa luapan horizontal pada 320, 360, 390, 768,
+  1024, dan 1440 px, kelima belas halaman.
+
+CATATAN TEKNIS
+  - Router memakai hash, misalnya MOCK_3.html#dosen. Satu halaman satu main.page.
+  - Beranda: gambar utama foto JARS, bukan WebGL. Tidak ada three.js lagi.
+  - Setiap halaman dibuka dengan blok JAWABAN SINGKAT (tiga baris) yang tetap
+    benar bila dikutip sendiri oleh mesin pencari atau asisten AI.
+  - llms.txt dan JSON-LD (CollegeOrUniversity, tiga program, FAQPage, 37 Person,
+    area riset) ditulis ulang setiap build, jadi angka dan nama selalu ikut.
+  - Halaman riset punya pencocokan topik: pengunjung menulis topik dengan bahasa
+    sehari-hari, skrip mencocokkan kata kunci ke keahlian 37 dosen, hasilnya
+    kartu nama, kelompok riset, kata kunci, dan tautan SINTA. Tautan lompat
+    "Langsung cocokkan topik" ada di kepala halaman riset.
+  - Modal biaya di halaman penerimaan masih contoh dan harus diganti angka resmi.

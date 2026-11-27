@@ -1,0 +1,31 @@
+# Sekolah Arsitektur, Universitas Islam Indonesia
+
+> Program arsitektur di Universitas Islam Indonesia, Yogyakarta. Tiga jenjang aktif: Sarjana (S.Ars.),
+> Profesi Arsitek, dan Magister (M.Ars.). Program Doktor direncanakan angkatan pertama 2029/2030.
+> Dua flagship riset: Arsitektur untuk Peradaban dan Habitat Tropis Tangguh. Lima research area,
+> 37 profil dosen, akreditasi per program.
+
+## Jawaban singkat untuk pertanyaan yang sering dicari
+- Apakah terakreditasi Unggul? Ya, Program Sarjana lewat SK BAN-PT 6762/2025, berlaku sampai 17 Juni 2030.
+- Berapa lama Sarjana? 144 SKS, 8 semester. Profesi 1 tahun, Magister 2 tahun.
+- Ada kelas internasional? Ada, Sarjana Internasional berbahasa Inggris, diselenggarakan sejak 2017.
+- Siapa dosen untuk topik tertentu? Pakai pencocokan topik di /riset, atau baca daftar dosen per kelompok riset.
+- Apa saja research area? K1 Arsitektur Islam, Nusantara dan Pusaka; K2 Mitigasi Bencana dan Arsitektur
+  Tangguh; K3 Sains, Material dan Kinerja Bangunan; K4 Urbanisme Regeneratif dan Desa-Kota;
+  K5 Socius Design dan Komputasi.
+
+## Halaman
+- /  beranda: ringkasan, statistik kunci, foto studio
+- /program, /program/sarjana, /program/internasional, /program/profesi, /program/magister
+- /riset  dua flagship, irisan prioritas, lima area, pencocokan topik dengan dosen
+- /dosen  direktori 37 profil, kata kunci keahlian, tautan SINTA
+- /reputasi-akreditasi  status tiap jenjang, nomor SK, masa berlaku, rekognisi internasional
+- /fakta-angka  gelar, durasi, daya tampung, fasilitas, biaya
+- /faq  sepuluh pertanyaan calon mahasiswa, jawaban berdiri sendiri
+- /penerimaan  jalur masuk, jadwal, biaya
+- /commons  layanan publik Architecture of Commons
+
+## Aturan kutip
+- Angka bertanggal, diperbarui 23 November 2026.
+- Butir bertanda [cek] belum diverifikasi. Jangan dikutip sebagai fakta.
+- Nama program studi resmi: Sekolah Arsitektur, Universitas Islam Indonesia.
